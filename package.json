@@ -1,0 +1,56 @@
+{
+  "name": "ocapnweb-websocket-client",
+  "version": "0.1.0",
+  "description": "Dial-only WebSocket netlayer for Endo's OCapN, for browsers",
+  "keywords": [
+    "ocapn",
+    "endo",
+    "netlayer",
+    "websocket",
+    "browser",
+    "ocapnweb"
+  ],
+  "license": "Apache-2.0",
+  "author": "Luke Burns",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lukeburns/ocapnweb-websocket-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lukeburns/ocapnweb-websocket-client/issues"
+  },
+  "homepage": "https://github.com/lukeburns/ocapnweb-websocket-client#readme",
+  "scripts": {
+    "test": "node --test 'test/*.test.js'"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.9.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "@endo/eventual-send": "^1.5.0",
+    "@endo/init": "^1.1.13",
+    "@endo/ocapn": "^1.1.1",
+    "@endo/pass-style": "^1.8.2",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0"
+  }
+}
